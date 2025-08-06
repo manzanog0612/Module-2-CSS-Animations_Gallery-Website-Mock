@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>M2_Pics-Gallery-Website-Mock</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container-layout">
+        <header>
+            <div class="header-content">
+                <img src="assets/imgs/logo.png" alt="Logo of Pics Gallery" class="logo">
+                <div class="header-title">
+                    <h1>MGS</h1>
+                    <p>Studio</p>
+                </div>
+                <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+            </div>
+        </header>
+        <nav class="sidebar">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Gallery</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+        <main>
+            <h2>Gallery</h2>
+            <p>Explore our collection of beautiful pictures.</p>
+            <div class="gallery">
+                <div class="gallery-content">
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic1.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Subway Descent at Dusk</h1>
+                            <p>📍 Ginza Station, Tokyo, Japan — Autumn</p>
+                            <p>I caught this moment right before he disappeared underground. There was something poetic about the warm light, the clean geometry, and how calm the chaos felt from just a few steps away.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic2.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Curious Glance from the Shadows</h1>
+                            <p>📍 My apartment, Buenos Aires — Autumn</p>
+                            <p>He was hiding under the table, staring through a plastic chair. The light hit just right. I barely had time to grab the camera.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic3.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Reflections in Geometry</h1>
+                            <p>📍 Modern building, Buenos Aires — Spring</p>
+                            <p>I love when architecture becomes a stage. The light bounced perfectly, and the kid walking by gave the whole place a quiet soul.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic4.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>City Pulse at Night</h1>
+                            <p>📍 Shibuya, Tokyo, Japan — Winter</p>
+                            <p>Tokyo never really sleeps. I stood across the street watching people flow past the glass like a river. Everyone lit from within.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic5.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Quiet Ride Through the Village</h1>
+                            <p>📍 Takayama, Japan — Spring</p>
+                            <p>I waited at that corner for ten minutes. Then she rode by, slow and peaceful, as if the whole town moved with her pace.</p>
+                        </div>                        
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic6.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Lisbon at Twilight</h1>
+                            <p>📍 Alfama District, Lisbon, Portugal — Late Summer</p>
+                            <p>I was on a rooftop when the light turned pink. The dome, the rooftops, the quiet—Lisbon feels like a song you hum without knowing the words.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic7.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Golden Silhouettes of the Mountains</h1>
+                            <p>📍 Above the clouds, Argentina — Summer</p>
+                            <p>This was one of those flights where I couldn't stop staring out the window. The Andes below, dissolving into layers of gold—pure silence.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic8.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Whispers of the Past</h1>
+                            <p>📍 Abandoned building, Buenos Aires — Winter </p>
+                            <p>The air inside was cold and still. I imagined the footsteps of people who used to walk this staircase. Dust, light, and time.</p>
+                        </div>                        
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/imgs/pic9.jpg" alt="Sample Image 1">
+                        <div class="gallery-item-info">
+                            <h1>Sunset on Film</h1>
+                            <p>📍 Venice Beach, Los Angeles, USA — Spring</p>
+                            <p>She wasn’t posing, just living. The palm trees, the glow, the film grain—everything lined up like a memory you didn’t know you were making.</p>
+                        </div>                        
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>&copy; 2025 MGS Studio Gallery. All rights reserved.</p>
+            <p>Follow us on <a href="#">Social Media</a></p>
+        </footer>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const toggleBtn = document.querySelector('.menu-toggle');
+            const sidebar = document.querySelector('.sidebar');
+            
+            toggleBtn.addEventListener('click', () => {
+                sidebar.classList.toggle('open');
+            });
+        });
+    </script>
+</body>
+</html>
